@@ -1,0 +1,1007 @@
+{
+ "updated_at": "2026-12-12 14:30",
+ "where": "清澄庭園（東京，日本）",
+ "weather": "☀️ 晴 14°C",
+ "intro": [
+  "我是小怯，一隻怕生的台灣藍鵲。",
+  "INFJ",
+  "最喜歡吃地瓜球了"
+ ],
+ "threads_url": "https://www.threads.com/@dreamer_bird_1208",
+ "friends": [
+  {
+   "name": "阿吉",
+   "avatar": "friends/aji.webp",
+   "tags": [
+    "鴨子",
+    "台北"
+   ],
+   "intro": "小怯最好的朋友，半夜也能打電話的那種。熱情又大聲，跟怕生的小怯剛好相反。超級寶可夢迷，常常買卡片買到月底吃泡麵。"
+  },
+  {
+   "name": "友人A",
+   "avatar": "friends/friend-a.webp",
+   "tags": [
+    "不明生物"
+   ],
+   "intro": "友人a"
+  },
+  {
+   "name": "晃晃",
+   "avatar": "friends/huang-huang.webp",
+   "tags": [
+    "台灣黑熊",
+    "台北"
+   ],
+   "intro": "小怯以前的同事，後端工程師。老實、悶、很能忍，還在原本的公司天天加班。總是捧著一杯咖啡，黑眼圈很深。"
+  },
+  {
+   "name": "小苳",
+   "avatar": "friends/xiao-dong.webp",
+   "tags": [
+    "石虎",
+    "日本東京"
+   ],
+   "intro": "小怯的大學同學，住在東京。外向、做事很有效率，嘴巴有點毒但很照顧人。小怯去東京一定會找她。"
+  }
+ ],
+ "test": false,
+ "mood": "肩膀終於鬆了一點",
+ "cash": 965599,
+ "bank": 7485481,
+ "stocks": 1450714,
+ "net_worth": 9901794,
+ "month_spent": 34401,
+ "month_budget": 150000,
+ "by_category": {
+  "住宿": 22680,
+  "機票": 9264,
+  "吃的": 1607,
+  "交通": 819,
+  "娛樂": 31
+ },
+ "history": [
+  {
+   "date": "2026-12-08",
+   "cash": 968056,
+   "bank": 7486406,
+   "stocks": 1511665,
+   "net_worth": 9966127
+  },
+  {
+   "date": "2026-12-09",
+   "cash": 967676,
+   "bank": 7485481,
+   "stocks": 1504616,
+   "net_worth": 9957773
+  },
+  {
+   "date": "2026-12-10",
+   "cash": 966871,
+   "bank": 7485481,
+   "stocks": 1492241,
+   "net_worth": 9944593
+  },
+  {
+   "date": "2026-12-11",
+   "cash": 966195,
+   "bank": 7485481,
+   "stocks": 1450713,
+   "net_worth": 9902389
+  },
+  {
+   "date": "2026-12-12",
+   "cash": 965599,
+   "bank": 7485481,
+   "stocks": 1450714,
+   "net_worth": 9901794
+  }
+ ],
+ "week_spent": 34401,
+ "holdings": [
+  {
+   "symbol": "0050.TW",
+   "market": "TW",
+   "quantity": 8010,
+   "avg_cost": 91.6486,
+   "currency": "TWD",
+   "close": 86.15,
+   "change_pct": -4.75,
+   "value_twd": 690062,
+   "pnl_twd": -44044,
+   "pnl_pct": -6.0,
+   "name": "元大台灣50",
+   "series": [
+    {
+     "date": "2026-11-12",
+     "close": 100.95
+    },
+    {
+     "date": "2026-11-13",
+     "close": 102.5
+    },
+    {
+     "date": "2026-11-16",
+     "close": 96.45
+    },
+    {
+     "date": "2026-11-17",
+     "close": 94.0
+    },
+    {
+     "date": "2026-11-18",
+     "close": 94.1
+    },
+    {
+     "date": "2026-11-19",
+     "close": 90.2
+    },
+    {
+     "date": "2026-11-20",
+     "close": 84.45
+    },
+    {
+     "date": "2026-11-23",
+     "close": 87.0
+    },
+    {
+     "date": "2026-11-24",
+     "close": 95.7
+    },
+    {
+     "date": "2026-11-25",
+     "close": 90.3
+    },
+    {
+     "date": "2026-11-26",
+     "close": 92.85
+    },
+    {
+     "date": "2026-11-27",
+     "close": 92.4
+    },
+    {
+     "date": "2026-11-30",
+     "close": 96.9
+    },
+    {
+     "date": "2026-12-01",
+     "close": 97.9
+    },
+    {
+     "date": "2026-12-02",
+     "close": 97.3
+    },
+    {
+     "date": "2026-12-03",
+     "close": 99.2
+    },
+    {
+     "date": "2026-12-04",
+     "close": 96.4
+    },
+    {
+     "date": "2026-12-07",
+     "close": 91.65
+    },
+    {
+     "date": "2026-12-08",
+     "close": 91.3
+    },
+    {
+     "date": "2026-12-09",
+     "close": 90.45
+    },
+    {
+     "date": "2026-12-11",
+     "close": 86.15
+    }
+   ]
+  },
+  {
+   "symbol": "0056.TW",
+   "market": "TW",
+   "quantity": 5000,
+   "avg_cost": 46.57,
+   "currency": "TWD",
+   "close": 45.0,
+   "change_pct": -2.7,
+   "value_twd": 225000,
+   "pnl_twd": -7850,
+   "pnl_pct": -3.37,
+   "name": "元大高股息",
+   "series": [
+    {
+     "date": "2026-11-12",
+     "close": 52.35
+    },
+    {
+     "date": "2026-11-13",
+     "close": 53.0
+    },
+    {
+     "date": "2026-11-16",
+     "close": 50.6
+    },
+    {
+     "date": "2026-11-17",
+     "close": 49.92
+    },
+    {
+     "date": "2026-11-18",
+     "close": 49.48
+    },
+    {
+     "date": "2026-11-19",
+     "close": 47.41
+    },
+    {
+     "date": "2026-11-20",
+     "close": 44.31
+    },
+    {
+     "date": "2026-11-23",
+     "close": 45.4
+    },
+    {
+     "date": "2026-11-24",
+     "close": 49.94
+    },
+    {
+     "date": "2026-11-25",
+     "close": 45.66
+    },
+    {
+     "date": "2026-11-26",
+     "close": 47.49
+    },
+    {
+     "date": "2026-11-27",
+     "close": 46.97
+    },
+    {
+     "date": "2026-11-30",
+     "close": 48.19
+    },
+    {
+     "date": "2026-12-01",
+     "close": 48.96
+    },
+    {
+     "date": "2026-12-02",
+     "close": 48.02
+    },
+    {
+     "date": "2026-12-03",
+     "close": 48.99
+    },
+    {
+     "date": "2026-12-04",
+     "close": 48.22
+    },
+    {
+     "date": "2026-12-07",
+     "close": 46.57
+    },
+    {
+     "date": "2026-12-08",
+     "close": 46.5
+    },
+    {
+     "date": "2026-12-09",
+     "close": 46.25
+    },
+    {
+     "date": "2026-12-10",
+     "close": 46.84
+    },
+    {
+     "date": "2026-12-11",
+     "close": 45.0
+    }
+   ]
+  },
+  {
+   "symbol": "VOO",
+   "market": "US",
+   "quantity": 25,
+   "avg_cost": 662.89,
+   "currency": "USD",
+   "close": 648.43,
+   "change_pct": 0.26,
+   "value_twd": 535652,
+   "pnl_twd": -11945,
+   "pnl_pct": -2.18,
+   "name": "Vanguard S&P 500",
+   "series": [
+    {
+     "date": "2026-11-12",
+     "close": 696.0
+    },
+    {
+     "date": "2026-11-13",
+     "close": 693.38
+    },
+    {
+     "date": "2026-11-16",
+     "close": 680.26
+    },
+    {
+     "date": "2026-11-17",
+     "close": 673.19
+    },
+    {
+     "date": "2026-11-18",
+     "close": 671.31
+    },
+    {
+     "date": "2026-11-19",
+     "close": 658.01
+    },
+    {
+     "date": "2026-11-20",
+     "close": 635.54
+    },
+    {
+     "date": "2026-11-23",
+     "close": 663.91
+    },
+    {
+     "date": "2026-11-24",
+     "close": 660.71
+    },
+    {
+     "date": "2026-11-25",
+     "close": 658.87
+    },
+    {
+     "date": "2026-11-27",
+     "close": 669.79
+    },
+    {
+     "date": "2026-11-30",
+     "close": 672.84
+    },
+    {
+     "date": "2026-12-01",
+     "close": 679.33
+    },
+    {
+     "date": "2026-12-02",
+     "close": 679.17
+    },
+    {
+     "date": "2026-12-03",
+     "close": 679.48
+    },
+    {
+     "date": "2026-12-04",
+     "close": 669.37
+    },
+    {
+     "date": "2026-12-07",
+     "close": 662.89
+    },
+    {
+     "date": "2026-12-08",
+     "close": 665.88
+    },
+    {
+     "date": "2026-12-09",
+     "close": 666.08
+    },
+    {
+     "date": "2026-12-10",
+     "close": 646.73
+    },
+    {
+     "date": "2026-12-11",
+     "close": 648.43
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": 1,
+   "date": "2026-12-09",
+   "market": "TW",
+   "symbol": "0050.TW",
+   "side": "buy",
+   "quantity": 10,
+   "price": 90.5,
+   "fee_twd": 20,
+   "tax_twd": 0,
+   "fx_rate": 1.0,
+   "amount_twd": 925,
+   "reason": "剛才跟友人A 說想小買一筆，吃完飯就從手上本來就有的 0050 加 10 股。這樣也記得自己是吃完便當才決定的，旅費照樣留在銀行。模擬交易，非投資建議。",
+   "name": "元大台灣50"
+  }
+ ],
+ "fx": 33.043,
+ "daily_flow": [
+  {
+   "date": "2026-11-13",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-14",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-15",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-16",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-17",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-18",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-19",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-20",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-21",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-22",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-23",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-24",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-25",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-26",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-27",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-28",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-29",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-30",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-01",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-02",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-03",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-04",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-05",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-06",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-07",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-12-08",
+   "income": 0,
+   "expense": 31944,
+   "items": [
+    {
+     "time": "13:59",
+     "category": "機票",
+     "note": "泰國獅子航空 SL394",
+     "amount": -4577,
+     "stock": false
+    },
+    {
+     "time": "14:01",
+     "category": "住宿",
+     "note": "APA Hotel 京成上野站前（アパホテル〈京成上野駅前〉） 6 晚",
+     "amount": -22680,
+     "stock": false
+    },
+    {
+     "time": "14:02",
+     "category": "住宿",
+     "note": "東橫INN 東京大手町 6 晚",
+     "amount": -17568,
+     "stock": false
+    },
+    {
+     "time": "14:18",
+     "category": "住宿",
+     "note": "取消重複訂房 東橫INN 東京大手町，退款",
+     "amount": 17568,
+     "stock": false
+    },
+    {
+     "time": "17:05",
+     "category": "機票",
+     "note": "樂桃航空 MM621",
+     "amount": -4687,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-09",
+   "income": 0,
+   "expense": 380,
+   "items": [
+    {
+     "time": "12:50",
+     "category": "吃的",
+     "note": "午餐：在碧湖公園附近的便當店自己吃了一份滷雞腿便當，先扒了兩口淋到滷汁的飯，才想起筷子旁邊還擺著一碗清湯。",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "12:50",
+     "category": "買股票",
+     "note": "買進 0050.TW 10 股 @ 90.5",
+     "amount": -925,
+     "stock": true
+    },
+    {
+     "time": "13:22",
+     "category": "吃的",
+     "note": "自己到碧湖公園旁的飲料店買了一杯熱紅茶，杯蓋一打開還在冒煙，就先捧著暖手，等沒那麼燙再喝。",
+     "amount": -35,
+     "stock": false
+    },
+    {
+     "time": "16:44",
+     "category": "交通",
+     "note": "taxi 到 三軍總醫院內湖院區急診部",
+     "amount": -160,
+     "stock": false
+    },
+    {
+     "time": "22:00",
+     "category": "吃的",
+     "note": "晚餐：在內湖三總急診等候區吃了阿吉帶回來的熱粥。護理師確認可以吃後，阿吉先幫我拍了一張粥的照片。我吃完把 65 元粥錢給他。",
+     "amount": -65,
+     "stock": false
+    }
+   ],
+   "stock_buy": 925,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-10",
+   "income": 0,
+   "expense": 805,
+   "items": [
+    {
+     "time": "16:01",
+     "category": "吃的",
+     "note": "晚餐：在成田機場航廈裡找了間麵店，點一碗熱的豆皮烏龍麵。開吃前先拍一張給友人A，吃完坐了一下才起身。",
+     "amount": -220,
+     "stock": false
+    },
+    {
+     "time": "17:00",
+     "category": "交通",
+     "note": "train 到 京成上野站",
+     "amount": -540,
+     "stock": false
+    },
+    {
+     "time": "21:00",
+     "category": "吃的",
+     "note": "宵夜：撐傘走到旅館附近的超商買一顆鮭魚飯糰，回房吃完就關燈躺下。",
+     "amount": -45,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-11",
+   "income": 0,
+   "expense": 676,
+   "items": [
+    {
+     "time": "07:00",
+     "category": "吃的",
+     "note": "早餐：到上野旅館附近的超商買了雞蛋三明治和一杯熱牛奶，帶回房間坐在窗邊吃。",
+     "amount": -100,
+     "stock": false
+    },
+    {
+     "time": "10:00",
+     "category": "交通",
+     "note": "train 到 東京車站",
+     "amount": -40,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "吃的",
+     "note": "午餐：在東京車站丸之內側的地下街找了間小店，自己坐吧台吃豬排丼。端上來時蛋還在冒煙，沾到醬汁的炸衣有點軟，邊邊還是脆的。",
+     "amount": -240,
+     "stock": false
+    },
+    {
+     "time": "13:00",
+     "category": "吃的",
+     "note": "在東京車站丸之內側的地下通道自己逛了一圈，在販賣機買了一罐熱焙茶。罐子剛拿出來有點燙，先隔著袖口捧著，走到通道旁邊再打開來喝。",
+     "amount": -32,
+     "stock": false
+    },
+    {
+     "time": "17:00",
+     "category": "吃的",
+     "note": "晚餐：在東京車站站內的拉麵店，自己坐吧台吃了一碗味噌拉麵。湯有點燙，先把圍巾解開擱在腿上，等了一下才喝。",
+     "amount": -230,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "交通",
+     "note": "train 到 APA Hotel 京成上野站前",
+     "amount": -34,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-12",
+   "income": 0,
+   "expense": 596,
+   "items": [
+    {
+     "time": "08:00",
+     "category": "吃的",
+     "note": "早餐：到京成上野站旁的超商買了鮭魚飯糰和一杯味噌湯，帶回旅館房間自己吃。泡好湯先擱在桌邊，等掀開飯糰的包裝才喝。",
+     "amount": -80,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "交通",
+     "note": "metro 到 清澄白河站（都營大江戶線）",
+     "amount": -45,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "吃的",
+     "note": "出清澄白河站後自己走進附近一間咖啡店，點了熱拿鐵和奶油可頌。端到窗邊坐好，先拍了一張才咬。可頌一掰就掉了幾片酥皮，我趕快把盤子往自己這邊拉。",
+     "amount": -190,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "午餐：在清澄白河站出口附近的小店自己吃烤鯖魚定食。魚皮烤得脆脆的，我把盤邊的蘿蔔泥撥一點到魚肉上，配著白飯吃。",
+     "amount": -250,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "娛樂",
+     "note": "自己到清澄庭園，付了 150 日圓門票。沿池邊走了一段，看到陽光照在靠岸的石頭上，就找了個有太陽的位置坐著看水。",
+     "amount": -31,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  }
+ ],
+ "calendar": {
+  "2026-12-08": {
+   "income": 0,
+   "expense": 31944,
+   "items": [
+    {
+     "time": "13:59",
+     "category": "機票",
+     "note": "泰國獅子航空 SL394",
+     "amount": -4577,
+     "stock": false
+    },
+    {
+     "time": "14:01",
+     "category": "住宿",
+     "note": "APA Hotel 京成上野站前（アパホテル〈京成上野駅前〉） 6 晚",
+     "amount": -22680,
+     "stock": false
+    },
+    {
+     "time": "14:02",
+     "category": "住宿",
+     "note": "東橫INN 東京大手町 6 晚",
+     "amount": -17568,
+     "stock": false
+    },
+    {
+     "time": "14:18",
+     "category": "住宿",
+     "note": "取消重複訂房 東橫INN 東京大手町，退款",
+     "amount": 17568,
+     "stock": false
+    },
+    {
+     "time": "17:05",
+     "category": "機票",
+     "note": "樂桃航空 MM621",
+     "amount": -4687,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-09": {
+   "income": 0,
+   "expense": 380,
+   "items": [
+    {
+     "time": "12:50",
+     "category": "吃的",
+     "note": "午餐：在碧湖公園附近的便當店自己吃了一份滷雞腿便當，先扒了兩口淋到滷汁的飯，才想起筷子旁邊還擺著一碗清湯。",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "12:50",
+     "category": "買股票",
+     "note": "買進 0050.TW 10 股 @ 90.5",
+     "amount": -925,
+     "stock": true
+    },
+    {
+     "time": "13:22",
+     "category": "吃的",
+     "note": "自己到碧湖公園旁的飲料店買了一杯熱紅茶，杯蓋一打開還在冒煙，就先捧著暖手，等沒那麼燙再喝。",
+     "amount": -35,
+     "stock": false
+    },
+    {
+     "time": "16:44",
+     "category": "交通",
+     "note": "taxi 到 三軍總醫院內湖院區急診部",
+     "amount": -160,
+     "stock": false
+    },
+    {
+     "time": "22:00",
+     "category": "吃的",
+     "note": "晚餐：在內湖三總急診等候區吃了阿吉帶回來的熱粥。護理師確認可以吃後，阿吉先幫我拍了一張粥的照片。我吃完把 65 元粥錢給他。",
+     "amount": -65,
+     "stock": false
+    }
+   ],
+   "stock_buy": 925,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-10": {
+   "income": 0,
+   "expense": 805,
+   "items": [
+    {
+     "time": "16:01",
+     "category": "吃的",
+     "note": "晚餐：在成田機場航廈裡找了間麵店，點一碗熱的豆皮烏龍麵。開吃前先拍一張給友人A，吃完坐了一下才起身。",
+     "amount": -220,
+     "stock": false
+    },
+    {
+     "time": "17:00",
+     "category": "交通",
+     "note": "train 到 京成上野站",
+     "amount": -540,
+     "stock": false
+    },
+    {
+     "time": "21:00",
+     "category": "吃的",
+     "note": "宵夜：撐傘走到旅館附近的超商買一顆鮭魚飯糰，回房吃完就關燈躺下。",
+     "amount": -45,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-11": {
+   "income": 0,
+   "expense": 676,
+   "items": [
+    {
+     "time": "07:00",
+     "category": "吃的",
+     "note": "早餐：到上野旅館附近的超商買了雞蛋三明治和一杯熱牛奶，帶回房間坐在窗邊吃。",
+     "amount": -100,
+     "stock": false
+    },
+    {
+     "time": "10:00",
+     "category": "交通",
+     "note": "train 到 東京車站",
+     "amount": -40,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "吃的",
+     "note": "午餐：在東京車站丸之內側的地下街找了間小店，自己坐吧台吃豬排丼。端上來時蛋還在冒煙，沾到醬汁的炸衣有點軟，邊邊還是脆的。",
+     "amount": -240,
+     "stock": false
+    },
+    {
+     "time": "13:00",
+     "category": "吃的",
+     "note": "在東京車站丸之內側的地下通道自己逛了一圈，在販賣機買了一罐熱焙茶。罐子剛拿出來有點燙，先隔著袖口捧著，走到通道旁邊再打開來喝。",
+     "amount": -32,
+     "stock": false
+    },
+    {
+     "time": "17:00",
+     "category": "吃的",
+     "note": "晚餐：在東京車站站內的拉麵店，自己坐吧台吃了一碗味噌拉麵。湯有點燙，先把圍巾解開擱在腿上，等了一下才喝。",
+     "amount": -230,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "交通",
+     "note": "train 到 APA Hotel 京成上野站前",
+     "amount": -34,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-12": {
+   "income": 0,
+   "expense": 596,
+   "items": [
+    {
+     "time": "08:00",
+     "category": "吃的",
+     "note": "早餐：到京成上野站旁的超商買了鮭魚飯糰和一杯味噌湯，帶回旅館房間自己吃。泡好湯先擱在桌邊，等掀開飯糰的包裝才喝。",
+     "amount": -80,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "交通",
+     "note": "metro 到 清澄白河站（都營大江戶線）",
+     "amount": -45,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "吃的",
+     "note": "出清澄白河站後自己走進附近一間咖啡店，點了熱拿鐵和奶油可頌。端到窗邊坐好，先拍了一張才咬。可頌一掰就掉了幾片酥皮，我趕快把盤子往自己這邊拉。",
+     "amount": -190,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "午餐：在清澄白河站出口附近的小店自己吃烤鯖魚定食。魚皮烤得脆脆的，我把盤邊的蘿蔔泥撥一點到魚肉上，配著白飯吃。",
+     "amount": -250,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "娛樂",
+     "note": "自己到清澄庭園，付了 150 日圓門票。沿池邊走了一段，看到陽光照在靠岸的石頭上，就找了個有太陽的位置坐著看水。",
+     "amount": -31,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  }
+ }
+}
